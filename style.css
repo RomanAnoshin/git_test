@@ -1,0 +1,15 @@
+body{
+    text-align: center;
+    color: #120a41;
+    background: lightblue;
+}
+
+p{
+    width: 35%;
+    padding:10px;
+    margin:20px auto;
+    border-color: #2437c8;
+    border: 2px solid;
+    border-radius: 20px;
+    background: rgb(205, 212, 255);
+}
